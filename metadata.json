@@ -1,0 +1,6 @@
+{
+  "name": "NEON PULSE",
+  "description": "Offline 2D neon-cyberpunk rhythm platformer by Younes Tahani featuring 11 worlds, Iranian architectural heritage, 56 levels, 6 modes, and real-time synthesized music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
